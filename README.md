@@ -2,6 +2,8 @@
 
 # Hollow King
 
+**[Play in your browser](https://mitchell-d00.github.io/Hollow-King-A-roguelike-that-runs-right-in-your-browser.-/)**
+
 A roguelike in a single HTML file. Pick one of six classes, fight down through
 twenty procedurally generated floors, and kill the Hollow King at the bottom.
 Death is permanent.
@@ -9,10 +11,6 @@ Death is permanent.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 The game saves in the browser each time you take the stairs. A save is deleted
 when the character dies or wins.
